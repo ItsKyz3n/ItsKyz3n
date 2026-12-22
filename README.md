@@ -1,61 +1,65 @@
 <div align="center">
 
-# Kyz3n
-
-### Software Developer · Backend & Systems · Game Technology
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:100b12,45:3b0a0a,75:dc2626,100:ff3b30&height=170&section=header&text=KYZ3N&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20SYSTEMS%20%7C%20TOOLS%20%7C%20GAME%20TECHNOLOGY&descAlignY=68&descSize=14" width="100%" />
 
 <p>
-  <a href="https://github.com/ItsKyz3n"><img src="https://img.shields.io/badge/GitHub-100b1f?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
-  <a href="https://github.com/ItsKyz3n?tab=repositories"><img src="https://img.shields.io/badge/Repositories-100b1f?style=for-the-badge&logo=gitbook&logoColor=c084fc" /></a>
-  <a href="https://github.com/ItsKyz3n?tab=followers"><img src="https://img.shields.io/github/followers/ItsKyz3n?style=for-the-badge&label=Followers&color=100b1f&labelColor=100b1f" /></a>
+<img src="https://img.shields.io/badge/Software%20Developer-0d1117?style=for-the-badge&logo=github&logoColor=ffffff" />
+<img src="https://img.shields.io/badge/Building%20with%20Java-dc2626?style=for-the-badge&logo=openjdk&logoColor=ffffff" />
+<img src="https://img.shields.io/badge/Always%20Learning-991b1b?style=for-the-badge&logo=bookstack&logoColor=ffffff" />
 </p>
 
 </div>
 
-> I build reliable software, explore systems deeply and turn ideas into maintainable products.
-
----
-
-## About me
-
-I am a software developer interested in building practical systems, developer tools and reliable applications.
-
-My work currently combines software engineering with backend logic, automation, performance-focused systems and game/server technology. I learn by building real projects and improving them over time.
-
-- Building software from concept to implementation
-- Exploring backend systems, APIs and automation
-- Working with performance-sensitive server applications
-- Designing clean and maintainable code
-- Learning continuously through practical projects
-
-## Focus areas
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="28%" valign="top" align="center">
 
-### Software engineering
+<img src="https://github.com/ItsKyz3n.png?size=300" width="190" alt="Kyz3n profile photo" />
+
+### Kyz3n
+
+`Software Developer`
+
+<a href="https://github.com/ItsKyz3n?tab=followers"><img src="https://img.shields.io/github/followers/ItsKyz3n?label=Followers&style=flat-square&color=dc2626" /></a>
+
+<a href="https://github.com/ItsKyz3n?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View-dc2626?style=flat-square&logo=github&logoColor=white" /></a>
+
+<br />
+
+**Focus**
+
+Software Engineering
+
+Backend & APIs
+
+Automation & Tools
+
+Game & Server Technology
+
+</td>
+<td width="72%" valign="top">
+
+## Who am I?
+
+I am a software developer focused on building practical, reliable and maintainable systems.
+
+I enjoy exploring backend logic, APIs, automation, developer tools and game/server technology. My approach is based on learning through real projects, solving problems carefully and improving systems over time.
+
+### What I work on
 
 - Application and backend development
 - APIs, integrations and automation
-- Maintainability and system design
-- Performance and reliability
-
-</td>
-<td width="50%" valign="top">
-
-### Technical projects
-
-- Developer tools and workflows
-- Game and server-side technology
+- Performance-sensitive server applications
 - Minecraft plugins and gameplay systems
-- Prototyping and experimentation
+- Clean architecture and maintainable code
+
+> I believe good software is built with curiosity, discipline and consistent improvement.
 
 </td>
 </tr>
 </table>
 
-## Technology
+## Technical toolkit
 
 <div align="center">
 
@@ -69,44 +73,59 @@ My work currently combines software engineering with backend logic, automation, 
 
 ## Featured project
 
-<div align="center">
+<table>
+<tr>
+<td width="58%" valign="top">
 
-<a href="https://github.com/ItsKyz3n/SevinGuardian">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ItsKyz3n&repo=SevinGuardian&theme=midnight-purple&hide_border=true&bg_color=100b1f" alt="SevinGuardian project card" />
-</a>
-
-</div>
-
-### SevinGuardian
+### [SevinGuardian](https://github.com/ItsKyz3n/SevinGuardian)
 
 A Java and Paper-based server project focused on performance monitoring, gameplay protection and reliable server systems.
 
-**Focus:** Java 21 · Paper API · performance · server reliability
+**Stack**
 
-## GitHub overview
+`Java 21` · `Paper API` · `Maven`
+
+**Focus**
+
+Performance · Server reliability · Gameplay protection
+
+</td>
+<td width="42%" valign="top" align="center">
+
+<a href="https://github.com/ItsKyz3n/SevinGuardian">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ItsKyz3n&repo=SevinGuardian&theme=dark&hide_border=true&bg_color=210b0b&title_color=ff6b6b&icon_color=ef4444" alt="SevinGuardian project card" />
+</a>
+
+</td>
+</tr>
+</table>
+
+## GitHub metrics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&hide_border=true&theme=midnight-purple&rank_icon=github&bg_color=100b1f&title_color=c084fc&icon_color=a855f7" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&hide_border=true&theme=midnight-purple&bg_color=100b1f&title_color=c084fc" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=ff4d4d&text_color=d1d5db&icon_color=ef4444&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&hide_border=true&theme=dark&bg_color=0d1117&title_color=ff4d4d&text_color=d1d5db" alt="Top languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=ItsKyz3n&theme=midnight-purple&hide_border=true&background=100b1f&ring=a855f7&fire=c084fc&currStreakLabel=c084fc" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=ItsKyz3n&theme=dark&hide_border=true&background=0d1117&ring=ef4444&fire=ff6b6b&currStreakLabel=ff4d4d" alt="GitHub streak" />
 
 </div>
 
-## Engineering principles
+## Developer principles
 
-| Principle | Meaning |
-| --- | --- |
-| Clarity | Code should be understandable before it is clever |
-| Reliability | Stable systems matter more than impressive demos |
-| Focus | Solve the real problem before adding complexity |
-| Progress | Improve through consistent, practical work |
+<table>
+<tr>
+<td width="25%" align="center"><b>Clarity</b><br /><sub>Make systems easy to understand.</sub></td>
+<td width="25%" align="center"><b>Reliability</b><br /><sub>Build for real-world use.</sub></td>
+<td width="25%" align="center"><b>Focus</b><br /><sub>Solve the real problem.</sub></td>
+<td width="25%" align="center"><b>Progress</b><br /><sub>Improve through practice.</sub></td>
+</tr>
+</table>
 
 <div align="center">
 
-### Build deliberately · Learn continuously · Keep improving
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff3b30,50:dc2626,100:100b12&height=100&section=footer" width="100%" />
 
 </div>
