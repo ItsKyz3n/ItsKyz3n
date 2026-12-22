@@ -1,130 +1,114 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,35:111827,70:1d4ed8,100:06b6d4&height=230&section=header&text=KYZ3N&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20BUILDER%20%7C%20PROBLEM%20SOLVER&descAlignY=62&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://raw.githubusercontent.com/ItsKyz3n/ItsKyz3n/main/anime-coding-banner.png" width="100%" alt="Anime coding world banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&width=850&height=80&lines=Building+software+that+works.;Exploring+code%2C+systems%2C+tools+and+game+technology." alt="Animated introduction" />
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2300&pause=700&color=FF2DAA&center=true&vCenter=true&width=850&lines=Welcome+to+my+coding+world.;Where+anime+energy+meets+software.;Code+the+future.+Build+your+own+world." alt="Anime coding typing animation" />
 
 <p>
-<img src="https://img.shields.io/badge/Focus-Software%20Development-2563eb?style=for-the-badge&logo=codeforces&logoColor=white" />
-<img src="https://img.shields.io/badge/Style-Dark%20%26%20Modern-111827?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Mindset-Always%20Learning-0891b2?style=for-the-badge&logo=rocket&logoColor=white" />
+<img src="https://img.shields.io/badge/PROGRAMMER-FF2DAA?style=for-the-badge&logo=codeforces&logoColor=white" />
+<img src="https://img.shields.io/badge/CREATIVE%20BUILDER-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" />
+<img src="https://img.shields.io/badge/ALWAYS%20LEARNING-06B6D4?style=for-the-badge&logo=bookstack&logoColor=white" />
 </p>
 
 <p>
-<a href="https://github.com/ItsKyz3n"><img src="https://komarev.com/ghpvc/?username=ItsKyz3n&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" /></a>
-<a href="https://github.com/ItsKyz3n?tab=followers"><img src="https://img.shields.io/github/followers/ItsKyz3n?label=FOLLOWERS&style=for-the-badge&color=0891b2" /></a>
-<a href="https://github.com/ItsKyz3n?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=ItsKyz3n&label=PROFILE%20VIEWS&color=ff2da1&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/ItsKyz3n?label=FOLLOWERS&style=for-the-badge&color=7c3aed" />
 </p>
 
 </div>
 
----
+## `// about_me`
 
-## `> whoami`
-
-```text
-Kyz3n = programmer + builder + lifelong learner
-
-I design, build and improve software across different areas of development.
-I enjoy turning ideas into real projects, experimenting with technologies
-and creating systems that are useful, reliable and fun to work with.
+```js
+const kyz3n = {
+  role: "Software Developer",
+  mindset: "Turn ideas into reality",
+  interests: [
+    "software development",
+    "backend systems",
+    "automation and tools",
+    "game technology",
+    "Minecraft development"
+  ],
+  philosophy: "Learn deeply. Build boldly. Improve constantly."
+};
 ```
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Coding animation" />
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3J3Z3JxNnV4bGZ0d3h2Y2t0eW9mY3J5cG5qZWVqY3R5Z2ZtZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/13HgwGsXF0aiGY/giphy.gif" width="420" alt="Anime coding animation" />
 
 </div>
 
-## `> what_i_build`
+## `// my_world`
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
+I am a programmer who likes to mix **technology, creativity and imagination**.
 
-### Software Development
+I build software, explore different technologies and create systems that feel useful, reliable and alive. My main playground is code, but my inspiration comes from games, anime, futuristic interfaces and the energy of building something from nothing.
 
-- Applications and practical tools
-- Backend logic and APIs
-- Automation and integrations
-- Performance-focused systems
+- Writing software and experimenting with new ideas
+- Building tools, systems, APIs and automation
+- Exploring backend, game and server-side development
+- Creating Minecraft plugins and gameplay systems
+- Improving performance, quality and user experience
 
-</td>
-<td width="50%" valign="top">
-
-### Creative Engineering
-
-- Game and Minecraft systems
-- Server-side development
-- Gameplay mechanics
-- Experiments and prototypes
-
-</td>
-</tr>
-</table>
-
-## `> tech_stack`
+## `// power_ups`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,kotlin,python,js,ts,html,css,sql,bash&perline=9" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=java,kotlin,python,js,ts,html,css,sql,bash&perline=9" alt="Programming languages" />
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=git,github,maven,gradle,docker,linux,idea,vscode&perline=8" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,maven,gradle,docker,linux,idea,vscode&perline=8" alt="Development tools" />
 
 <br /><br />
 
-<img src="https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=ED8B00" />
-<img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1" />
-<img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624" />
+<img src="https://img.shields.io/badge/Java-16112B?style=for-the-badge&logo=openjdk&logoColor=ED8B00" />
+<img src="https://img.shields.io/badge/Python-16112B?style=for-the-badge&logo=python&logoColor=3776AB" />
+<img src="https://img.shields.io/badge/JavaScript-16112B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/TypeScript-16112B?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+<img src="https://img.shields.io/badge/SQL-16112B?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
 
 </div>
 
-## `> featured_project`
+## `// featured_project`
 
 <div align="center">
 
 <a href="https://github.com/ItsKyz3n/SevinGuardian">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ItsKyz3n&repo=SevinGuardian&theme=tokyonight&hide_border=true&bg_color=111827" alt="SevinGuardian" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ItsKyz3n&repo=SevinGuardian&theme=radical&hide_border=true&bg_color=16112B" alt="SevinGuardian project" />
 </a>
 
 </div>
 
 **SevinGuardian** is a Java/Paper project focused on performance monitoring, gameplay protection and reliable Minecraft server systems.
 
-## `> github_activity`
+## `// github_power_level`
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&count_private=true&hide_border=true&bg_color=111827&title_color=38bdf8&text_color=cbd5e1&icon_color=06b6d4&rank_icon=github" alt="GitHub statistics" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&hide_border=true&bg_color=111827&title_color=38bdf8&text_color=cbd5e1" alt="Top languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&count_private=true&hide_border=true&bg_color=16112B&title_color=FF2DAA&text_color=E9D5FF&icon_color=06B6D4&rank_icon=github" alt="GitHub statistics" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&hide_border=true&bg_color=16112B&title_color=FF2DAA&text_color=E9D5FF" alt="Top languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=ItsKyz3n&theme=tokyonight&hide_border=true&background=111827&ring=38bdf8&fire=06b6d4&currStreakLabel=38bdf8" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=ItsKyz3n&theme=radical&hide_border=true&background=16112B&ring=FF2DAA&fire=F97316&currStreakLabel=06B6D4" alt="GitHub streak" />
 
 <br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=ItsKyz3n&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=ItsKyz3n&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" />
 
 </div>
 
-## `> contribution_graph`
+## `// final_message`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&bg_color=111827&color=38bdf8&line=06b6d4&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+### `Anime imagination. Developer discipline. Unlimited possibilities.`
 
-</div>
-
-<div align="center">
-
-### `Keep building. Keep learning. Keep shipping.`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,45:1d4ed8,75:111827,100:050505&height=140&section=footer&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:7c3aed,70:ff2da1,100:111827&height=150&section=footer&animation=twinkling" width="100%" alt="Colorful animated footer" />
 
 </div>
