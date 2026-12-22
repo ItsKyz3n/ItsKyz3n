@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ItsKyz3n/ItsKyz3n/main/anime-coding-banner.png" width="100%" alt="Anime coding world banner" />
+<img src="https://raw.githubusercontent.com/ItsKyz3n/ItsKyz3n/main/original-anime-coding-banner.jpg" width="100%" alt="Anime coding world banner" />
 
 <br />
 
