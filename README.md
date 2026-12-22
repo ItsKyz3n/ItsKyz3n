@@ -1,41 +1,95 @@
+<div align="center">
+
 # Kyz3n
 
-**Software Developer** focused on building reliable software, backend systems, developer tools and server-side applications.
+### Software Developer · Backend & Systems · Tools & Game Technology
 
-I enjoy turning ideas into maintainable implementations, learning through real projects and improving systems over time.
+<p>
+  <a href="https://github.com/ItsKyz3n"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/ItsKyz3n?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d1117?style=for-the-badge&logo=gitbook&logoColor=58a6ff" /></a>
+  <a href="https://github.com/ItsKyz3n?tab=followers"><img src="https://img.shields.io/github/followers/ItsKyz3n?style=for-the-badge&label=Followers&color=0d1117&labelColor=0d1117" /></a>
+</p>
 
-## Areas of interest
+</div>
 
-- Software engineering and application development
-- Backend systems, APIs and integrations
-- Automation and developer tooling
-- Performance, reliability and maintainability
+> I build reliable software, explore systems deeply and turn ideas into maintainable products.
+
+## What I do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Software Engineering
+
+- Application and backend development
+- APIs, integrations and automation
+- Performance and reliability improvements
+- Clean, maintainable system design
+
+</td>
+<td width="50%" valign="top">
+
+### Technical Exploration
+
+- Developer tools and workflows
 - Game and server-side technology
+- Minecraft plugins and gameplay systems
+- Prototyping ideas through real projects
 
-## Technical interests
+</td>
+</tr>
+</table>
 
-`Java` `Kotlin` `Python` `JavaScript` `TypeScript` `SQL` `Bash`
+## Technology
 
-`Git` `GitHub` `Maven` `Gradle` `Docker` `Linux`
+<div align="center">
 
-## Selected project
+<img src="https://skillicons.dev/icons?i=java,kotlin,python,js,ts,html,css,sql,bash&perline=9" alt="Programming languages" />
 
-### [SevinGuardian](https://github.com/ItsKyz3n/SevinGuardian)
+<br />
+
+<img src="https://skillicons.dev/icons?i=git,github,maven,gradle,docker,linux,idea,vscode&perline=8" alt="Tools and platforms" />
+
+</div>
+
+## Featured work
+
+<a href="https://github.com/ItsKyz3n/SevinGuardian">
+  <img align="right" width="380" src="https://github-readme-stats.vercel.app/api/pin/?username=ItsKyz3n&repo=SevinGuardian&theme=github_dark&hide_border=true" alt="SevinGuardian project card" />
+</a>
+
+### SevinGuardian
 
 A Java and Paper-based server project focused on performance monitoring, gameplay protection and reliable server systems.
 
+**Focus:** Java 21 · Paper API · performance · server reliability
+
+<br clear="right" />
+
 ## Engineering principles
 
-- Prefer clear and maintainable code
-- Solve the actual problem before adding complexity
-- Measure performance instead of guessing
-- Keep systems reliable and easy to understand
-- Learn continuously through implementation
+- Keep complexity intentional
+- Prefer clarity over cleverness
+- Measure before optimizing
+- Build for reliability and long-term maintenance
+- Learn by shipping real work
 
-## GitHub
+## GitHub activity
 
-[View my repositories](https://github.com/ItsKyz3n?tab=repositories) · [View my activity](https://github.com/ItsKyz3n)
+<div align="center">
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&hide_border=true&theme=github_dark" alt="Top languages" />
 
-_Build deliberately. Solve real problems. Keep improving._
+<br />
+
+<img src="https://streak-stats.demolab.com?user=ItsKyz3n&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+<div align="center">
+
+### Build deliberately. Solve real problems. Keep improving.
+
+</div>
