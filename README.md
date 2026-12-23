@@ -1,116 +1,73 @@
 <div align="center">
 
-<img src="./assets/kyz3n-v2.svg" width="100%" alt="KYZ3N — monochrome animated ASCII torus and terminal" />
+<img src="./assets/identity-v3.svg" width="100%" alt="KYZ3N — rotating ASCII globe and monochrome identity" />
 
-`SYSTEM DESIGN`  ·  `SERVER DEVELOPMENT`  ·  `CODE CULTURE`
-
-</div>
-
-```text
-┌─[ ky z 3 n @ localhost ]─────────────────────────────────────┐
-│  $ whoami                                                   │
-│  > Minecraft server developer / Java & Paper                │
-│  > Curious about the machinery behind the game.              │
-│  > Build for performance. Design for reliability.            │
-└──────────────────────────────────────────────────────────────┘
-```
-
-<img src="./assets/kyz3n-topology.svg" width="100%" alt="Animated conceptual server architecture" />
-
-### // 01 — CORE DIRECTIVES
-
-```java
-final class Kyz3n {
-    static final String[] FOCUS = {
-        "Server performance",
-        "Gameplay integrity",
-        "Plugin architecture",
-        "Redstone optimization",
-        "Duplication prevention"
-    };
-    static final String MOTTO = "Build. Break. Understand. Rebuild.";
-}
-```
-
-I develop Java plugins for Paper and explore how Minecraft servers behave under real gameplay conditions. My focus is responsive gameplay, fair play and dependable server-side systems.
-
-### // 02 — TECHNOLOGY MATRIX
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/JAVA-111111?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/PAPER-111111?style=for-the-badge&logo=papermc&logoColor=white" alt="Paper" />
-<img src="https://img.shields.io/badge/MINECRAFT-111111?style=for-the-badge&logoColor=white" alt="Minecraft" />
-<img src="https://img.shields.io/badge/GIT-111111?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<sub>01 / IDENTITY &nbsp; · &nbsp; 02 / ENGINEERING &nbsp; · &nbsp; 03 / ACTIVITY</sub>
 
 </div>
 
-```text
-  CURRENT FOCUS                   EXPLORATION / ROADMAP
-  ────────────────────────────    ────────────────────────────
-  [::] Java & Paper               [..] JVM internals
-  [::] Plugin development         [..] Linux / Docker
-  [::] Server optimization        [..] Redis / PostgreSQL
-  [::] Gameplay protection        [..] Distributed systems
-                                  [..] Network engineering
-                                  [..] Security research
-                                  [..] Rust / low-level systems
-```
+<br />
 
-<img src="./assets/kyz3n-signal.svg" width="100%" alt="Animated decorative packet stream and signal trace" />
-
-### // 03 — RESEARCH DIRECTORIES
+## 01 / Identity
 
 ```text
-  /kyz3n
-  ├── core/
-  │   ├── runtime
-  │   ├── performance
-  │   └── architecture
-  ├── gameplay/
-  │   ├── integrity
-  │   ├── redstone
-  │   └── exploit-prevention
-  └── horizon/
-      ├── infrastructure
-      ├── observability
-      └── security
+$ whoami
+  ItsKyz3n
 
-  // Conceptual map of interests and future exploration.
+$ cat /etc/profile
+  role      = Minecraft server developer
+  runtime   = Java / Paper
+  focus     = performance, integrity, reliability
 ```
 
-### // 04 — PUBLIC TELEMETRY
+I build server-side plugins for Minecraft, with an interest in the mechanics behind reliable gameplay. My work focuses on performance, fair play and understanding how systems behave under load.
+
+<br />
+
+## 02 / Engineering
+
+<img src="./assets/modules-v3.svg" width="100%" alt="Animated engineering modules" />
+
+```text
+  ┌─ SERVER ENGINEERING
+  │
+  ├── runtime       Java · Paper · plugin architecture
+  ├── performance   profiling · redstone optimization
+  ├── integrity     anti-cheat · duplication prevention
+  │
+  └─ EXPLORATION
+      JVM internals · Linux · networking
+      distributed systems · security research
+      Docker · Redis · PostgreSQL · Rust
+```
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&bg_color=080808&color=ffffff&line=ffffff&point=aaaaaa&hide_border=true&area=false" width="100%" alt="GitHub contribution graph" />
-
-<img src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&bg_color=080808&title_color=ffffff&text_color=cccccc&icon_color=ffffff&hide_border=true" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&bg_color=080808&title_color=ffffff&text_color=cccccc&hide_border=true" alt="Repository languages" />
-
-<img src="https://streak-stats.demolab.com?user=ItsKyz3n&background=080808&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999&hide_border=true" alt="Contribution streak" />
+<img src="./assets/kyz3n-topology.svg" width="100%" alt="Conceptual server architecture with animated data flow" />
 
 </div>
 
-### // 05 — EXIT NODE
+<br />
+
+## 03 / Activity
 
 <div align="center">
 
-```text
-          .       *        .       .
-      .        .-""""-.         *
-              /  .--.  \
-         *   |  /    \  |    .
-             |  \    /  |
-      .       \  '--'  /        *
-               '-....-'
-          .        |        .
-                   |
-           S I G N A L  E N D
-```
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&bg_color=090909&color=ffffff&line=ffffff&point=aaaaaa&hide_border=true&area=false&hide_title=true" width="100%" alt="GitHub contribution history" />
 
-[ SOURCE / REPOSITORIES ](https://github.com/ItsKyz3n?tab=repositories) · [ IDENTITY / GITHUB ](https://github.com/ItsKyz3n)
+<img src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&bg_color=090909&title_color=ffffff&text_color=cccccc&icon_color=ffffff&hide_border=true" width="49%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&bg_color=090909&title_color=ffffff&text_color=cccccc&hide_border=true" width="49%" alt="Repository languages" />
 
-`EOF :: KYZ3N_ :: NO FINAL BUILD`
+</div>
+
+<br />
+
+<img src="./assets/kyz3n-signal.svg" width="100%" alt="Decorative animated signal trace" />
+
+<div align="center">
+
+**BUILD. BREAK. UNDERSTAND. REBUILD.**
+
+<sub>[SOURCE ARCHIVE](https://github.com/ItsKyz3n?tab=repositories) &nbsp; / &nbsp; [GITHUB](https://github.com/ItsKyz3n)</sub>
 
 </div>
