@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/identity-v3.svg" width="100%" alt="KYZ3N — rotating ASCII globe and monochrome identity" />
+<img src="./assets/identity-v3.svg" width="100%" alt="KYZ3N — rotating ASCII globe and crimson identity" />
 
 <sub>01 / IDENTITY &nbsp; · &nbsp; 02 / ENGINEERING &nbsp; · &nbsp; 03 / ACTIVITY</sub>
 
@@ -8,7 +8,7 @@
 
 <br />
 
-## 01 / Identity
+## 01 / IDENTITY — CRIMSON PROTOCOL
 
 ```text
 $ whoami
@@ -24,7 +24,7 @@ I build server-side plugins for Minecraft, with an interest in the mechanics beh
 
 <br />
 
-## 02 / Engineering
+## 02 / ENGINEERING — RED CORE
 
 <img src="./assets/modules-v3.svg" width="100%" alt="Animated engineering modules" />
 
@@ -49,14 +49,14 @@ I build server-side plugins for Minecraft, with an interest in the mechanics beh
 
 <br />
 
-## 03 / Activity
+## 03 / ACTIVITY — SIGNAL TRACE
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&bg_color=090909&color=ffffff&line=ffffff&point=aaaaaa&hide_border=true&area=false&hide_title=true" width="100%" alt="GitHub contribution history" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&bg_color=100307&color=ff334b&line=ff334b&point=ff6577&hide_border=true&area=false&hide_title=true" width="100%" alt="GitHub contribution history" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&bg_color=090909&title_color=ffffff&text_color=cccccc&icon_color=ffffff&hide_border=true" width="49%" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&bg_color=090909&title_color=ffffff&text_color=cccccc&hide_border=true" width="49%" alt="Repository languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&bg_color=100307&title_color=ff334b&text_color=ff9aa5&icon_color=ff334b&hide_border=true" width="49%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&bg_color=100307&title_color=ff334b&text_color=ff9aa5&hide_border=true" width="49%" alt="Repository languages" />
 
 </div>
 
