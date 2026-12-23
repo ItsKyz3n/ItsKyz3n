@@ -1,73 +1,72 @@
 <div align="center">
 
-<img src="./assets/identity-v3.svg" width="100%" alt="KYZ3N — rotating ASCII globe and crimson identity" />
+<img src="./assets/winter-identity.svg" width="100%" alt="KYZ3N winter protocol — animated snowfall and ASCII Christmas tree" />
 
-<sub>01 / IDENTITY &nbsp; · &nbsp; 02 / ENGINEERING &nbsp; · &nbsp; 03 / ACTIVITY</sub>
-
-</div>
+<sub>WINTER EDITION / 2026 &nbsp; • &nbsp; PERSONAL SOURCE ARCHIVE</sub>
 
 <br />
 
-## 01 / IDENTITY — CRIMSON PROTOCOL
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=FF334B&center=true&vCenter=true&width=500&lines=INITIALIZING+WINTER+PROTOCOL...;JAVA+%2F+PAPER+%2F+MINECRAFT;BUILD.+BREAK.+UNDERSTAND.+REBUILD.;MERRY+CHRISTMAS+%2F+KYZ3N" alt="Animated winter terminal messages" />
+
+</div>
+
+## 01 / Identity
 
 ```text
-$ whoami
-  ItsKyz3n
-
-$ cat /etc/profile
-  role      = Minecraft server developer
-  runtime   = Java / Paper
-  focus     = performance, integrity, reliability
+╭─[ root@kyz3n ]─[ ~/winter ]
+│
+├─ HANDLE    : ItsKyz3n
+├─ DOMAIN    : Minecraft server development
+├─ RUNTIME   : Java / Paper
+└─ DIRECTIVE : Build reliable systems.
 ```
 
-I build server-side plugins for Minecraft, with an interest in the mechanics behind reliable gameplay. My work focuses on performance, fair play and understanding how systems behave under load.
+I build Java plugins for Paper servers, focusing on performance, gameplay integrity and dependable server-side tools.
 
-<br />
+## 02 / Engineering
 
-## 02 / ENGINEERING — RED CORE
+<img src="./assets/winter-modules.svg" width="100%" alt="Three animated engineering modules in crimson" />
 
-<img src="./assets/modules-v3.svg" width="100%" alt="Animated engineering modules" />
+<div align="center">
+
+<img src="https://img.shields.io/badge/JAVA-8C1025?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/PAPER-8C1025?style=for-the-badge&logo=papermc&logoColor=white" alt="Paper" />
+<img src="https://img.shields.io/badge/MINECRAFT-8C1025?style=for-the-badge&logoColor=white" alt="Minecraft" />
+<img src="https://img.shields.io/badge/GIT-8C1025?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+
+</div>
 
 ```text
-  ┌─ SERVER ENGINEERING
-  │
-  ├── runtime       Java · Paper · plugin architecture
-  ├── performance   profiling · redstone optimization
-  ├── integrity     anti-cheat · duplication prevention
-  │
-  └─ EXPLORATION
-      JVM internals · Linux · networking
-      distributed systems · security research
-      Docker · Redis · PostgreSQL · Rust
+ /engineering
+ ├── server-runtime
+ ├── plugin-architecture
+ ├── performance-profiling
+ ├── redstone-optimization
+ └── gameplay-protection
+
+ /exploration
+ ├── JVM internals / Linux / Docker
+ ├── networking / distributed systems
+ └── Rust / databases / security research
 ```
 
+## 03 / Public telemetry
+
 <div align="center">
 
-<img src="./assets/kyz3n-topology.svg" width="100%" alt="Conceptual server architecture with animated data flow" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&bg_color=100307&color=ffffff&line=ff334b&point=ffffff&hide_border=true&area=true&area_color=9b1028&hide_title=true" width="100%" alt="GitHub activity in crimson and white" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&bg_color=100307&title_color=ff334b&text_color=ffffff&icon_color=ff334b&hide_border=true" width="49%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&bg_color=100307&title_color=ff334b&text_color=ffffff&hide_border=true" width="49%" alt="Repository languages" />
 
 </div>
 
-<br />
-
-## 03 / ACTIVITY — SIGNAL TRACE
+## 04 / End of transmission
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&bg_color=100307&color=ff334b&line=ff334b&point=ff6577&hide_border=true&area=false&hide_title=true" width="100%" alt="GitHub contribution history" />
+<img src="./assets/winter-footer.svg" width="100%" alt="Animated Christmas greeting" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&bg_color=100307&title_color=ff334b&text_color=ff9aa5&icon_color=ff334b&hide_border=true" width="49%" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&bg_color=100307&title_color=ff334b&text_color=ff9aa5&hide_border=true" width="49%" alt="Repository languages" />
-
-</div>
-
-<br />
-
-<img src="./assets/kyz3n-signal.svg" width="100%" alt="Decorative animated signal trace" />
-
-<div align="center">
-
-**BUILD. BREAK. UNDERSTAND. REBUILD.**
-
-<sub>[SOURCE ARCHIVE](https://github.com/ItsKyz3n?tab=repositories) &nbsp; / &nbsp; [GITHUB](https://github.com/ItsKyz3n)</sub>
+[ SOURCE ARCHIVE ](https://github.com/ItsKyz3n?tab=repositories) &nbsp; / &nbsp; [ PROFILE ](https://github.com/ItsKyz3n)
 
 </div>
