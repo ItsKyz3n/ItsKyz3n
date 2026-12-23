@@ -1,131 +1,94 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:100b12,45:3b0a0a,75:dc2626,100:ff3b30&height=170&section=header&text=KYZ3N&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20SYSTEMS%20%7C%20TOOLS%20%7C%20GAME%20TECHNOLOGY&descAlignY=68&descSize=14" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,45:250b0b,75:dc2626,100:ff3b30&height=175&section=header&text=KYZ3N&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=MINECRAFT%20SERVER%20DEVELOPER%20%7C%20JAVA%20%7C%20PAPER&descAlignY=68&descSize=14" width="100%" alt="Kyz3n — Minecraft server developer" />
 
-<p>
-<img src="https://img.shields.io/badge/Software%20Developer-0d1117?style=for-the-badge&logo=github&logoColor=ffffff" />
-<img src="https://img.shields.io/badge/Building%20with%20Java-dc2626?style=for-the-badge&logo=openjdk&logoColor=ffffff" />
-<img src="https://img.shields.io/badge/Always%20Learning-991b1b?style=for-the-badge&logo=bookstack&logoColor=ffffff" />
-</p>
+<img src="https://img.shields.io/badge/Minecraft-Server%20Development-171a21?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft server development" />
+<img src="https://img.shields.io/badge/Java-Plugin%20Development-dc2626?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java plugin development" />
+<img src="https://img.shields.io/badge/Paper-Server%20Platform-991b1b?style=for-the-badge&logo=papermc&logoColor=white" alt="Paper server platform" />
 
 </div>
 
 <table>
 <tr>
-<td width="28%" valign="top" align="center">
+<td width="29%" valign="top" align="center">
 
-<img src="https://github.com/ItsKyz3n.png?size=300" width="190" alt="Kyz3n profile photo" />
+<img src="https://github.com/ItsKyz3n.png?size=300" width="190" alt="Kyz3n's GitHub avatar" />
 
 ### Kyz3n
 
-`Software Developer`
+`Minecraft Server Developer`
 
-<a href="https://github.com/ItsKyz3n?tab=followers"><img src="https://img.shields.io/github/followers/ItsKyz3n?label=Followers&style=flat-square&color=dc2626" /></a>
+<a href="https://github.com/ItsKyz3n?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-dc2626?style=flat-square&logo=github&logoColor=white" alt="Explore repositories" /></a>
 
-<a href="https://github.com/ItsKyz3n?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View-dc2626?style=flat-square&logo=github&logoColor=white" /></a>
+---
 
-<br />
+**Main focus**
 
-**Focus**
+Java plugins
 
-Software Engineering
+Paper servers
 
-Backend & APIs
+Performance & optimization
 
-Automation & Tools
+Anti-cheat & fair gameplay
 
-Game & Server Technology
+Redstone farms & duplication prevention
 
 </td>
-<td width="72%" valign="top">
+<td width="71%" valign="top">
 
 ## Who am I?
 
-I am a software developer focused on building practical, reliable and maintainable systems.
+I'm Kyz3n, a Minecraft server developer building Java plugins for Paper. I focus on making server experiences smoother, safer, and more reliable—from performance improvements to gameplay protection.
 
-I enjoy exploring backend logic, APIs, automation, developer tools and game/server technology. My approach is based on learning through real projects, solving problems carefully and improving systems over time.
+I enjoy digging into how servers behave under real gameplay conditions and building practical solutions for issues like anti-cheat, redstone-farm performance, and item duplication.
 
-### What I work on
+> Focused on better performance, fair gameplay, and dependable server-side tools.
 
-- Application and backend development
-- APIs, integrations and automation
-- Performance-sensitive server applications
-- Minecraft plugins and gameplay systems
-- Clean architecture and maintainable code
+### What I'm interested in
 
-> I believe good software is built with curiosity, discipline and consistent improvement.
+- **Server performance** — finding bottlenecks and keeping gameplay responsive.
+- **Anti-cheat** — helping protect fair play.
+- **Redstone farms** — understanding and improving demanding farm behavior.
+- **Duplication prevention** — preventing item exploits and keeping server economies fair.
 
 </td>
 </tr>
 </table>
 
-## Technical toolkit
+## My toolkit
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,kotlin,python,js,ts,html,css,sql,bash&perline=9" alt="Programming languages" />
-
-<br />
-
-<img src="https://skillicons.dev/icons?i=git,github,maven,gradle,docker,linux,idea,vscode&perline=8" alt="Tools and platforms" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Paper-2E7D32?style=for-the-badge&logo=papermc&logoColor=white" alt="Paper" />
+<img src="https://img.shields.io/badge/Minecraft-Development-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft development" />
+<img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
 
-## Featured project
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### [SevinGuardian](https://github.com/ItsKyz3n/SevinGuardian)
-
-A Java and Paper-based server project focused on performance monitoring, gameplay protection and reliable server systems.
-
-**Stack**
-
-`Java 21` · `Paper API` · `Maven`
-
-**Focus**
-
-Performance · Server reliability · Gameplay protection
-
-</td>
-<td width="42%" valign="top" align="center">
-
-<a href="https://github.com/ItsKyz3n/SevinGuardian">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ItsKyz3n&repo=SevinGuardian&theme=dark&hide_border=true&bg_color=210b0b&title_color=ff6b6b&icon_color=ef4444" alt="SevinGuardian project card" />
-</a>
-
-</td>
-</tr>
-</table>
-
-## GitHub metrics
+## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=ff4d4d&text_color=d1d5db&icon_color=ef4444&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&hide_border=true&theme=dark&bg_color=0d1117&title_color=ff4d4d&text_color=d1d5db" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=ff4d4d&text_color=d1d5db&icon_color=ef4444&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&hide_border=true&theme=dark&bg_color=0d1117&title_color=ff4d4d&text_color=d1d5db" alt="Most used languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=ItsKyz3n&theme=dark&hide_border=true&background=0d1117&ring=ef4444&fire=ff6b6b&currStreakLabel=ff4d4d" alt="GitHub streak" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&bg_color=0d1117&color=ff6b6b&line=ef4444&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
-## Developer principles
+## A note about my work
 
-<table>
-<tr>
-<td width="25%" align="center"><b>Clarity</b><br /><sub>Make systems easy to understand.</sub></td>
-<td width="25%" align="center"><b>Reliability</b><br /><sub>Build for real-world use.</sub></td>
-<td width="25%" align="center"><b>Focus</b><br /><sub>Solve the real problem.</sub></td>
-<td width="25%" align="center"><b>Progress</b><br /><sub>Improve through practice.</sub></td>
-</tr>
-</table>
+> **Always improving**<br />
+> Good server tools come from testing, curiosity, and careful iteration. I'm here to keep learning and make each build more reliable than the last.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff3b30,50:dc2626,100:100b12&height=100&section=footer" width="100%" />
+<a href="https://github.com/ItsKyz3n"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-171a21?style=for-the-badge&logo=github&logoColor=white" alt="Visit Kyz3n on GitHub" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff3b30,50:dc2626,100:081018&height=100&section=footer" width="100%" alt="Red and black footer" />
 
 </div>
