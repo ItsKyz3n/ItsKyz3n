@@ -1,94 +1,84 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:081018,45:250b0b,75:dc2626,100:ff3b30&height=175&section=header&text=KYZ3N&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=MINECRAFT%20SERVER%20DEVELOPER%20%7C%20JAVA%20%7C%20PAPER&descAlignY=68&descSize=14" width="100%" alt="Kyz3n — Minecraft server developer" />
-
-<img src="https://img.shields.io/badge/Minecraft-Server%20Development-171a21?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft server development" />
-<img src="https://img.shields.io/badge/Java-Plugin%20Development-dc2626?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java plugin development" />
-<img src="https://img.shields.io/badge/Paper-Server%20Platform-991b1b?style=for-the-badge&logo=papermc&logoColor=white" alt="Paper server platform" />
+<img src="./assets/kyz3n-orbit.svg" width="100%" alt="KYZ3N — animated ASCII orbital terminal" />
 
 </div>
 
-<table>
-<tr>
-<td width="29%" valign="top" align="center">
+```text
+┌─[ root@kyz3n ]─[ ~/identity ]
+└──╼ $ cat profile.conf
 
-<img src="https://github.com/ItsKyz3n.png?size=300" width="190" alt="Kyz3n's GitHub avatar" />
+  HANDLE      :: ItsKyz3n
+  DOMAIN      :: Minecraft server development
+  RUNTIME     :: Java / Paper
+  OBJECTIVE   :: reliable systems / fair gameplay
+```
 
-### Kyz3n
+### 01 / SYSTEM MODULES
 
-`Minecraft Server Developer`
+```text
+  ┌─────────────────┐
+  │  JAVA / PAPER   │
+  └────────┬────────┘
+           │
+     ┌─────┴───────────────┐
+     │   SERVER RUNTIME    │
+     └─────┬───────────────┘
+           │
+           ├── [01] Performance & optimization
+           ├── [02] Anti-cheat & fair gameplay
+           ├── [03] Redstone farm behavior
+           └── [04] Item duplication prevention
+```
 
-<a href="https://github.com/ItsKyz3n?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-dc2626?style=flat-square&logo=github&logoColor=white" alt="Explore repositories" /></a>
+I build Java plugins for Paper servers, focusing on performance, dependable server-side tools and fair gameplay. I enjoy investigating server behavior under real gameplay conditions and improving each build through testing and iteration.
 
----
+<img src="./assets/kyz3n-signal.svg" width="100%" alt="Animated monochrome signal and packet visualization" />
 
-**Main focus**
+### 02 / SOURCE CODE
 
-Java plugins
+```java
+// Design principles
+record Objective(String focus, String outcome) {}
 
-Paper servers
-
-Performance & optimization
-
-Anti-cheat & fair gameplay
-
-Redstone farms & duplication prevention
-
-</td>
-<td width="71%" valign="top">
-
-## Who am I?
-
-I'm Kyz3n, a Minecraft server developer building Java plugins for Paper. I focus on making server experiences smoother, safer, and more reliable—from performance improvements to gameplay protection.
-
-I enjoy digging into how servers behave under real gameplay conditions and building practical solutions for issues like anti-cheat, redstone-farm performance, and item duplication.
-
-> Focused on better performance, fair gameplay, and dependable server-side tools.
-
-### What I'm interested in
-
-- **Server performance** — finding bottlenecks and keeping gameplay responsive.
-- **Anti-cheat** — helping protect fair play.
-- **Redstone farms** — understanding and improving demanding farm behavior.
-- **Duplication prevention** — preventing item exploits and keeping server economies fair.
-
-</td>
-</tr>
-</table>
-
-## My toolkit
+var objectives = List.of(
+    new Objective("performance", "responsive gameplay"),
+    new Objective("protection",  "fair gameplay"),
+    new Objective("reliability", "dependable systems")
+);
+```
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Paper-2E7D32?style=for-the-badge&logo=papermc&logoColor=white" alt="Paper" />
-<img src="https://img.shields.io/badge/Minecraft-Development-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft development" />
-<img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/JAVA-000000?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/PAPER-000000?style=flat-square&logo=papermc&logoColor=white" alt="Paper" />
+<img src="https://img.shields.io/badge/MINECRAFT-000000?style=flat-square&logoColor=white" alt="Minecraft" />
+<img src="https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
 
-## GitHub activity
+### 03 / ACTIVITY LOG
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=ff4d4d&text_color=d1d5db&icon_color=ef4444&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsKyz3n&layout=compact&hide_border=true&theme=dark&bg_color=0d1117&title_color=ff4d4d&text_color=d1d5db" alt="Most used languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&bg_color=080808&color=ffffff&line=ffffff&point=aaaaaa&hide_border=true&area=false" width="100%" alt="GitHub contribution graph" />
 
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&bg_color=0d1117&color=ff6b6b&line=ef4444&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-stats.vercel.app/api?username=ItsKyz3n&show_icons=true&bg_color=080808&title_color=ffffff&text_color=cccccc&icon_color=ffffff&hide_border=true" alt="GitHub statistics" />
 
 </div>
 
-## A note about my work
+### 04 / CONNECTION
 
-> **Always improving**<br />
-> Good server tools come from testing, curiosity, and careful iteration. I'm here to keep learning and make each build more reliable than the last.
+```text
+  [::] 01001011 01011001 01011010 00110011 01001110
+  [OK] Session established.
+  [>>] Explore the source.
+```
 
 <div align="center">
 
-<a href="https://github.com/ItsKyz3n"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-171a21?style=for-the-badge&logo=github&logoColor=white" alt="Visit Kyz3n on GitHub" /></a>
+[ REPOSITORIES ](https://github.com/ItsKyz3n?tab=repositories) · [ PROFILE ](https://github.com/ItsKyz3n)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff3b30,50:dc2626,100:081018&height=100&section=footer" width="100%" alt="Red and black footer" />
+`EOF // KYZ3N_ // KEEP BUILDING`
 
 </div>
