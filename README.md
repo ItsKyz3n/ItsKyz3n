@@ -1,105 +1,107 @@
-<!-- KYZ3N Engineering Works · original animated industrial pixel art -->
+<!-- KYZ3N Engineering Works // Mega Factory. All artwork is original; telemetry uses public GitHub data. -->
 <div align="center">
-  <img src="./assets/factory/engineering-works.png" width="100%" alt="KYZ3N Engineering Works — a vast automated voxel factory with server racks, industrial furnaces, redstone-inspired circuitry, farms, storage and conveyors"/>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/factory/v2/hero-still.jpg">
+    <img src="./assets/factory/v2/mega-factory.svg" width="100%" alt="KYZ3N Engineering Works: animated voxel megafactory with smelters, steam, glowing red circuitry, waterfalls, automated storage and conveyors"/>
+  </picture>
   <br/>
   <a href="https://github.com/ItsKyz3n/ItsKyz3n/stargazers"><img src="https://img.shields.io/github/stars/ItsKyz3n/ItsKyz3n?label=STARS&amp;style=for-the-badge&amp;logo=github&amp;logoColor=fff0db&amp;labelColor=a82e3c&amp;color=201b20" alt="Profile repository stars"/></a>
   <a href="https://github.com/ItsKyz3n/ItsKyz3n/forks"><img src="https://img.shields.io/github/forks/ItsKyz3n/ItsKyz3n?label=FORKS&amp;style=for-the-badge&amp;logo=git&amp;logoColor=fff0db&amp;labelColor=a82e3c&amp;color=201b20" alt="Profile repository forks"/></a>
   <a href="https://github.com/ItsKyz3n?tab=followers"><img src="https://img.shields.io/github/followers/ItsKyz3n?label=FOLLOWERS&amp;style=for-the-badge&amp;logo=github&amp;logoColor=fff0db&amp;labelColor=a82e3c&amp;color=201b20" alt="GitHub followers"/></a>
-  <br/>
-  <img src="./assets/factory/power-rail.svg" width="100%" alt=""/>
 </div>
 
-**Hey, I'm KYZ3N.** I'm a Minecraft server developer with a strong interest in software systems and automation. I build Java plugins for Paper, approach performance as an engineering problem, and enjoy finding the connections between game mechanics, code, infrastructure and reliable systems.
+**Hey, I'm KYZ3N.** I develop Minecraft server plugins in Java and Paper, with an engineering mindset toward performance, automation and software systems. Beyond game development, I'm expanding into backend services, developer tooling, infrastructure and dependable software architecture.
+
+## Factory map
 
 <div align="center">
-  <img src="./assets/factory/divisions-title.svg" width="410" alt="Engineering divisions"/>
+  <img src="./assets/factory/v2/campus-map.jpg" width="100%" alt="Isometric pixel-art campus: from left to right, a glowing smelting forge, compute datacenter, automated warehouse, cyan research laboratory and deployment logistics hub, connected by rails and red circuitry"/>
+  <img src="./assets/factory/v2/power-network.svg" width="100%" alt="Animated redstone-inspired power network connecting the Minecraft forge, backend compute, data storage, reliability research and CI deployment"/>
 </div>
+
+<div align="center">
+  <a href="#minecraft--server-engineering"><b>Forge</b></a> ·
+  <a href="#beyond-minecraft--rd"><b>Compute</b></a> ·
+  <a href="#beyond-minecraft--rd"><b>Storage</b></a> ·
+  <a href="#beyond-minecraft--rd"><b>R&amp;D Lab</b></a> ·
+  <a href="#project-bay"><b>Project Bay</b></a> ·
+  <a href="#factory-control-room"><b>Control Room</b></a>
+</div>
+
+## Minecraft &amp; server engineering
 
 <table width="100%">
 <tr>
 <td width="40%" valign="middle" align="center">
-  <img src="./assets/factory/production-floor.gif" width="100%" alt="Animated industrial block factory with processing lines, furnaces, farms and circuit signals"/>
+  <img src="./assets/factory/production-floor.gif" width="100%" alt="Animated original voxel smelting facility with automated production lines, furnaces, farms and circuitry"/>
 </td>
 <td width="60%" valign="middle">
 
-### Minecraft &amp; server engineering
-
-My current development focus is server-side gameplay and infrastructure.
-
-- **Java &amp; Paper plugins** — event-driven mechanics, reusable systems and plugin architecture.
-- **Server performance** — optimization, tick behavior and efficient resource use.
-- **Redstone &amp; automation** — complex farms, mechanics and reliable processing systems.
-- **Gameplay integrity** — anti-cheat concepts, defensive checks and item duplication prevention.
-
-<a href="https://papermc.io/"><img alt="Paper API" src="https://img.shields.io/badge/PAPER-API-a82e3c?style=for-the-badge&amp;labelColor=201b20"/></a>
-<a href="https://github.com/ItsKyz3n?tab=repositories"><img alt="Browse public repositories" src="https://img.shields.io/badge/PUBLIC_REPOS-246965?style=for-the-badge&amp;logo=github&amp;logoColor=fff0db"/></a>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-  <img src="./assets/factory/engineering-line.svg" width="100%" alt="Animated engineering conveyor: design, implement, test, deploy, measure"/>
-</td>
-</tr>
-<tr>
-<td width="40%" valign="middle" align="center">
-  <img src="./assets/factory/compute-core.gif" width="100%" alt="Animated server control station with cooling fans and illuminated data circuits"/>
-</td>
-<td width="60%" valign="middle">
-
-### Beyond Minecraft
-
-Areas I’m exploring and building toward in broader software engineering:
-
-- **Backend engineering** — Java services, modular architecture and APIs.
-- **Developer tooling** — scripting, workflow automation and build tooling.
-- **Data systems** — SQL, persistence, caching and state management.
-- **Infrastructure** — Linux, containers, deployment and CI/CD.
-- **Reliability** — testing, observability, profiling and defensive software design.
-
-My goal is to create systems that remain understandable, efficient and dependable as they grow.
+- **Java / Paper:** event-driven plugins, gameplay mechanics and reusable server systems.
+- **Performance:** tick behavior, efficient resource use, optimization and scalability.
+- **Redstone &amp; automation:** farms, processing loops and complex server mechanics.
+- **Gameplay integrity:** defensive checks, anti-cheat concepts and item duplication prevention.
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-  <img src="./assets/factory/power-rail.svg" width="100%" alt=""/>
-  <a href="https://github.com/ItsKyz3n/ItsKyz3n/blob/main/scripts/render_foundry.py"><img src="./assets/factory/contribution-foundry.svg" width="100%" alt="KYZ3N Contribution Foundry: a custom animated three-dimensional calendar built from publicly visible GitHub contributions"/></a>
-</div>
+<img src="./assets/factory/engineering-line.svg" width="100%" alt="Animated engineering workflow: design, implement, test, deploy, measure"/>
 
-<sub>Every block represents a real calendar day. Heights reflect relative contribution volume; the conveyor and scanner illustrate the industrial theme. The foundry refreshes automatically via GitHub Actions.</sub>
-
-<div align="center">
-  <a href="https://github.com/ItsKyz3n"><img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&amp;bg_color=101013&amp;color=e9cdb6&amp;line=e65c53&amp;point=79d9ca&amp;area=true&amp;area_color=91333f&amp;hide_border=true&amp;hide_title=true" width="100%" alt="Live recent GitHub contribution activity"/></a>
-</div>
+## Beyond Minecraft / R&amp;D
 
 <table width="100%">
 <tr>
-<td width="49%" align="center" valign="middle">
-  <img src="./assets/factory/toolkit-title-v2.svg" width="330" alt="Toolkit and lab"/>
-  <br/>
-  <b>Core development tools</b>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=java,git,github&amp;theme=dark&amp;perline=3" width="160" alt="Core tools: Java, Git and GitHub"/>
-  <br/>
-  <a href="https://papermc.io/"><img src="https://img.shields.io/badge/PAPER-API-a82e3c?style=for-the-badge&amp;labelColor=201b20" alt="Paper API"/></a>
-  <br/><br/>
-  <b>Expanding my toolkit</b>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=python,ts,linux,docker,mysql,redis,githubactions&amp;theme=dark&amp;perline=4" width="200" alt="Exploring Python, TypeScript, Linux, Docker, MySQL, Redis and GitHub Actions"/>
+<td width="60%" valign="middle">
+
+Areas I'm actively exploring and building toward:
+
+- **Backend &amp; APIs:** Java services, modular systems and architecture.
+- **Developer tooling:** scripts, automation and build workflows.
+- **Data:** SQL, persistence, caching and state management.
+- **Infrastructure:** Linux, containers, deployment and CI/CD.
+- **Reliability:** profiling, testing, observability and defensive software design.
+
 </td>
-<td width="51%" valign="middle" align="center">
-  <a href="https://github.com/ItsKyz3n/ItsKyz3n"><img src="./assets/factory/repository-terminal.svg" width="100%" alt="Open KYZ3N public profile repository"/></a>
-  <br/>
-  <a href="https://github.com/ItsKyz3n/ItsKyz3n/blob/main/scripts/render_foundry.py"><img src="./assets/factory/foundry-metrics.svg" width="100%" alt="Real public contribution streak and active-day metrics"/></a>
+<td width="40%" align="center" valign="middle">
+  <img src="./assets/factory/compute-core.gif" width="100%" alt="Animated compute control station with cooling fans, servers and glowing blue circuitry"/>
 </td>
 </tr>
 </table>
+<div align="center">
+  <img src="./assets/factory/v2/research-lab.svg" width="100%" alt="Research laboratory: exploration tracks for backend systems, software reliability, data and infrastructure"/>
+</div>
+
+## Project bay
+
+<img src="./assets/factory/v2/project-bay.svg" width="100%" alt="Engineering Works, a public project with three real modules: original animated factory artwork, the Python contribution foundry and automated public telemetry"/>
+
+| Mega Factory | Contribution Foundry | Control Room |
+| :--- | :--- | :--- |
+| [Animated forge demo](https://github.com/ItsKyz3n/ItsKyz3n/blob/main/assets/factory/v2/forge-loop.gif) · [Artwork](https://github.com/ItsKyz3n/ItsKyz3n/tree/main/assets/factory/v2) · [Animation source](https://github.com/ItsKyz3n/ItsKyz3n/blob/main/scripts/render_factory_art.py) | [Python renderer](https://github.com/ItsKyz3n/ItsKyz3n/blob/main/scripts/render_foundry.py) · [Tests](https://github.com/ItsKyz3n/ItsKyz3n/blob/main/scripts/test_render_foundry.py) | [Telemetry source](https://github.com/ItsKyz3n/ItsKyz3n/blob/main/scripts/render_factory_live.py) · [Automation runs](https://github.com/ItsKyz3n/ItsKyz3n/actions/workflows/contribution-foundry.yml) |
+
+These are working modules in my public profile project. The [public repository catalog](https://github.com/ItsKyz3n?tab=repositories) is the place to explore other available work.
+<!-- PUBLIC-PROJECTS:START -->
+<!-- PUBLIC-PROJECTS:END -->
+
+## Factory control room
 
 <div align="center">
-  <a href="https://github.com/ItsKyz3n"><img src="https://img.shields.io/badge/GITHUB-ITSKYZ3N-a82e3c?style=for-the-badge&amp;logo=github&amp;logoColor=fff0db&amp;labelColor=201b20" alt="KYZ3N on GitHub"/></a>
-  <a href="https://github.com/ItsKyz3n?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PUBLIC_REPOS-246965?style=for-the-badge&amp;logo=git&amp;logoColor=fff0db&amp;labelColor=201b20" alt="Explore public repositories"/></a>
+  <a href="https://github.com/ItsKyz3n/ItsKyz3n/actions/workflows/contribution-foundry.yml"><img src="./assets/factory/v2/control-room.svg" width="100%" alt="Real public activity dashboard: calendar contributions, active days, busiest day, current streak, longest streak, public repos discovered and last 35 days of activity"/></a>
+  <a href="https://github.com/ItsKyz3n/ItsKyz3n/commits/main"><img src="./assets/factory/v2/commit-terminal.svg" width="100%" alt="Daily snapshot of recent real public repository commits, dates in UTC, repository names, commit hashes and messages"/></a>
+  <a href="https://github.com/ItsKyz3n/ItsKyz3n/blob/main/scripts/render_foundry.py"><img src="./assets/factory/v2/contribution-foundry.svg" width="100%" alt="Original animated three-dimensional contribution foundry with one voxel per day based on the actual public GitHub contribution calendar"/></a>
+</div>
+
+<sub>Real publicly visible GitHub data, refreshed daily via GitHub Actions. The moving conveyor, scanner and status lights are visual effects; no private project data is displayed. Block height represents relative daily contribution volume.</sub>
+
+## Toolchain
+
+<img src="./assets/factory/v2/pixel-toolkit.svg" width="100%" alt="Original pixel art tech icons: core Java, Paper, Git, GitHub; expanding toolkit Python, TypeScript, Linux, Docker, SQL, Redis and GitHub Actions"/>
+
+<div align="center">
+  <a href="https://github.com/ItsKyz3n?tab=repositories"><b>Explore public repositories</b></a> ·
+  <a href="https://github.com/ItsKyz3n/ItsKyz3n"><b>View the engineering works source</b></a> ·
+  <a href="https://github.com/ItsKyz3n/ItsKyz3n/actions/workflows/contribution-foundry.yml"><b>Factory automation</b></a>
   <br/>
-  <img src="./assets/factory/power-rail.svg" width="100%" alt=""/>
+  <img src="./assets/factory/v2/power-network.svg" width="100%" alt=""/>
 </div>

@@ -1,5 +1,4 @@
-name: Refresh contribution foundry
-
+name: Refresh engineering works
 on:
   schedule:
     - cron: '23 3 * * *'
@@ -7,7 +6,10 @@ on:
   push:
     paths:
       - 'scripts/render_foundry.py'
+      - 'scripts/render_factory_live.py'
+      - 'scripts/render_factory_art.py'
       - 'scripts/test_render_foundry.py'
+      - 'scripts/test_render_factory.py'
       - '.github/workflows/contribution-foundry.yml'
 
 permissions:
@@ -20,23 +22,23 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     if: github.ref == 'refs/heads/main'
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Test renderer
-        run: python3 -m unittest discover -s scripts -p test_render_foundry.py -v
-      - name: Render public calendar
-        run: python3 scripts/render_foundry.py --username ItsKyz3n --output assets/factory/contribution-foundry.svg
-      - name: Commit changed chart
+      - name: Test public renderers and SVGs
+        run: python3 -m unittest discover -s scripts -p 'test_render_*.py' -v
+      - name: Refresh public contribution calendar, control room and project catalog
+        run: python3 scripts/render_factory_live.py --username ItsKyz3n
+      - name: Commit changed public telemetry
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/factory/contribution-foundry.svg assets/factory/foundry-metrics.svg
+          git add README.md assets/factory/v2/control-room.svg assets/factory/v2/commit-terminal.svg assets/factory/v2/contribution-foundry.svg assets/factory/v2/foundry-metrics.svg
           if git diff --cached --quiet; then
-            echo "The public calendar is unchanged."
+            echo "Public telemetry is unchanged."
             exit 0
           fi
-          git commit -m "Refresh public contribution foundry"
+          git commit -m "Refresh factory telemetry"
           git push origin HEAD:main
