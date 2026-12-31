@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="30" viewBox="0 0 850 30" shape-rendering="crispEdges" role="img" aria-label="Animated pixel circuit divider"><title>Animated pixel circuit divider</title>
+<path d="M8 15h72l7-7h230l7 7h202l7-7h230l7 7h72" stroke="#63303f" stroke-width="4" fill="none"/>
+<path d="M8 17h72l7 7h230l7-7h202l7 7h230l7-7h72" stroke="#32283a" stroke-width="2" fill="none"/>
+<path d="M8 15h72l7-7h230l7 7h202l7-7h230l7 7h72" stroke="#f34464" stroke-dasharray="25 180" stroke-width="4" fill="none"><animate attributeName="stroke-dashoffset" values="0;-820" dur="7s" repeatCount="indefinite"/></path>
+<rect x="6" y="11" width="8" height="8" fill="#cf2348"/><rect x="318" y="11" width="8" height="8" fill="#63d5cc"/><rect x="526" y="11" width="8" height="8" fill="#63d5cc"/><rect x="837" y="11" width="8" height="8" fill="#cf2348"/>
+</svg>
