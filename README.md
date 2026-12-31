@@ -1,48 +1,14 @@
 <div align="center">
 
-<img src="./assets/kyz3n-banner.svg" width="100%" alt="KYZ3N custom animated developer banner" />
+<img src="./assets/kyz3n-showcase.svg" width="100%" alt="KYZ3N custom animated profile dashboard" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2600&pause=850&color=FF5268&center=true&vCenter=true&width=720&lines=Welcome+to+the+KYZ3N+workspace.;Java+%2B+Paper+%2B+systems+engineering.;Build+with+intent.+Ship+with+care." alt="KYZ3N animated typing line" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=850&color=FF5268&center=true&vCenter=true&width=720&lines=Welcome+to+the+KYZ3N+workspace.;Java+%2B+Paper+%2B+systems+engineering.;Build+with+intent.+Ship+with+care." alt="KYZ3N animated typing line" />
 
 </div>
 
-<table>
-<tr>
-<td width="31%" valign="top" align="center">
-
-<img src="https://avatars.githubusercontent.com/u/339676188?v=4" width="190" alt="KYZ3N GitHub avatar" />
-
-# KYZ3N
-
-### Software & Systems Engineer
-
-Building clean server-side software, Minecraft infrastructure, and tools that stay understandable under pressure.
-
-[![Repositories](https://img.shields.io/badge/REPOSITORIES-EXPLORE-ff1838?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsKyz3n?tab=repositories)
-
-</td>
-<td width="69%" valign="top">
-
-## Who am I?
-
-I am **KYZ3N**, a developer focused on Java, Paper plugins, performance, and reliable gameplay systems. My work sits where application code meets infrastructure, observability, and defensive engineering.
-
-I like systems that are easy to read, simple to operate, and difficult to break. Every project is an opportunity to learn a deeper layer of the stack and turn that knowledge into something useful.
-
-```text
-FOCUS     Java / Paper / backend systems
-BUILDING  Minecraft infrastructure and plugins
-METHOD    Understand → design → measure → improve
-STATUS    Always learning, always shipping
-```
-
-</td>
-</tr>
-</table>
-
 <img src="./assets/kyz3n-ribbon.svg" width="100%" alt="KYZ3N animated signal divider" />
 
-## Technology stack
+## The stack behind the signal
 
 <div align="center">
 
@@ -57,53 +23,15 @@ STATUS    Always learning, always shipping
 | Performance and optimization | Infrastructure and observability |
 | Gameplay integrity | Defensive security and testing |
 
-## Selected projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ SevinGuardian
-
-Server-side engineering project from the Sevin workspace.
-
-[Open repository →](https://github.com/ItsKyz3n/SevinGuardian)
-
-</td>
-<td width="50%" valign="top">
-
-### ❄️ SevinFrostbite
-
-Paper plugin work from my Minecraft engineering stack.
-
-[Open repository →](https://github.com/ItsKyz3n/SevinFrostbite)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📡 SevinStations
-
-A server-side project built around reusable systems.
-
-[Open repository →](https://github.com/ItsKyz3n/SevinStations)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ GlazeCore
-
-Shared foundations and reusable server-side components.
-
-[Open repository →](https://github.com/ItsKyz3n/GlazeCore)
-
-</td>
-</tr>
-</table>
+## Open project links
 
 <div align="center">
-<img src="./assets/kyz3n-core.svg" width="420" alt="KYZ3N custom animated systems core" />
+
+[![SevinGuardian](https://img.shields.io/badge/SEVINGUARDIAN-SERVER_ENGINEERING-ff1838?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsKyz3n/SevinGuardian)
+[![GlazeCore](https://img.shields.io/badge/GLAZECORE-SHARED_FOUNDATIONS-ff1838?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsKyz3n/GlazeCore)
+[![SevinFrostbite](https://img.shields.io/badge/SEVINFROSTBITE-PAPER_PLUGIN_WORK-ff1838?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsKyz3n/SevinFrostbite)
+[![SevinStations](https://img.shields.io/badge/SEVINSTATIONS-REUSABLE_SYSTEMS-ff1838?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsKyz3n/SevinStations)
+
 </div>
 
 ## Engineering mindset
@@ -116,6 +44,10 @@ var kyz3n = new Principles(
     "Measure, test, optimize, repeat."
 );
 ```
+
+<div align="center">
+<img src="./assets/kyz3n-core.svg" width="420" alt="KYZ3N custom animated systems core" />
+</div>
 
 <img src="./assets/kyz3n-ribbon.svg" width="100%" alt="KYZ3N animated signal divider" />
 
@@ -138,10 +70,6 @@ var kyz3n = new Principles(
 
 [![GitHub](https://img.shields.io/badge/GITHUB-ITSKYZ3N-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsKyz3n)
 [![Projects](https://img.shields.io/badge/PROJECTS-VIEW_ALL-ff1838?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsKyz3n?tab=repositories)
-
-</div>
-
-<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:210b12,50:101722,100:05070b&animation=fadeIn" width="100%" alt="KYZ3N animated footer" />
 
