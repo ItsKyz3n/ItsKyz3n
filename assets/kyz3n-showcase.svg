@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">KYZ3N custom profile showcase</title>
+  <desc id="desc">A dark red and black profile dashboard for KYZ3N with identity, skills, projects, and contribution signal.</desc>
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06080c"/><stop offset=".55" stop-color="#0d121b"/><stop offset="1" stop-color="#220b12"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff1838" stop-opacity="0"/><stop offset=".5" stop-color="#ff1838"/><stop offset="1" stop-color="#ff1838" stop-opacity="0"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#121925"/><stop offset="1" stop-color="#0b0f17"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="760" rx="22" fill="url(#page)"/>
+  <rect width="1200" height="760" rx="22" fill="url(#grid)"/>
+  <path d="M-50 620C180 430 290 740 525 535S880 210 1250 360" fill="none" stroke="#ff1838" stroke-opacity=".08" stroke-width="70"/>
+  <path d="M-20 620C180 430 290 740 525 535S880 210 1230 360" fill="none" stroke="#ff1838" stroke-opacity=".42" stroke-width="2" stroke-dasharray="6 16"><animate attributeName="stroke-dashoffset" from="0" to="-220" dur="6s" repeatCount="indefinite"/></path>
+  <rect x="36" y="28" width="1128" height="64" rx="12" fill="#090c13" stroke="#ff1838" stroke-opacity=".3"/>
+  <text x="62" y="68" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="800" letter-spacing="8">KYZ3N</text>
+  <text x="275" y="66" fill="#ff8393" font-family="monospace" font-size="14" letter-spacing="3">SOFTWARE / SYSTEMS / CODE</text>
+  <rect x="1002" y="46" width="126" height="28" rx="14" fill="#3a0c18" stroke="#ff1838" stroke-opacity=".7"/>
+  <circle cx="1021" cy="60" r="5" fill="#ff1838" filter="url(#glow)"><animate attributeName="opacity" values="1;.25;1" dur="1.3s" repeatCount="indefinite"/></circle>
+  <text x="1035" y="65" fill="#ff9aa8" font-family="monospace" font-size="12" letter-spacing="2">ONLINE</text>
+  <rect x="36" y="112" width="294" height="600" rx="16" fill="url(#card)" stroke="#ff1838" stroke-opacity=".35"/>
+  <circle cx="183" cy="235" r="94" fill="#080b11" stroke="#ff1838" stroke-width="4"/>
+  <circle cx="183" cy="235" r="78" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" from="0 183 235" to="360 183 235" dur="14s" repeatCount="indefinite"/></circle>
+  <path d="M150 188v94M150 235l65-48M150 235l68 48" fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round" filter="url(#glow)"/>
+  <text x="183" y="368" text-anchor="middle" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="800" letter-spacing="4">KYZ3N</text>
+  <text x="183" y="397" text-anchor="middle" fill="#ff6f80" font-family="monospace" font-size="13" letter-spacing="2">MINECRAFT SERVER DEV</text>
+  <rect x="67" y="430" width="232" height="36" rx="8" fill="#ff1838" fill-opacity=".12" stroke="#ff1838" stroke-opacity=".65"/>
+  <text x="183" y="453" text-anchor="middle" fill="#ffb2bc" font-family="monospace" font-size="12" letter-spacing="2">JAVA / PAPER / SYSTEMS</text>
+  <g font-family="monospace" font-size="12" fill="#cbd5e1"><text x="70" y="510">STATUS</text><text x="208" y="510" fill="#ff7182">BUILDING</text><text x="70" y="542">FOCUS</text><text x="208" y="542" fill="#ff7182">PERFORMANCE</text><text x="70" y="574">MODE</text><text x="208" y="574" fill="#ff7182">ALWAYS LEARNING</text></g>
+  <path d="M66 610h230" stroke="#ff1838" stroke-opacity=".35"/>
+  <text x="66" y="646" fill="#94a3b8" font-family="monospace" font-size="12">Understand → design</text>
+  <text x="66" y="670" fill="#94a3b8" font-family="monospace" font-size="12">measure → improve</text>
+  <rect x="354" y="112" width="810" height="600" rx="16" fill="url(#card)" stroke="#ffffff" stroke-opacity=".11"/>
+  <text x="390" y="158" fill="#ff5268" font-family="monospace" font-size="13" letter-spacing="3">01 / WHO AM I?</text>
+  <text x="390" y="198" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700">I build systems that stay understandable.</text>
+  <text x="390" y="232" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="14">Java, Paper plugins, server performance, infrastructure,</text>
+  <text x="390" y="254" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="14">observability, and defensive engineering.</text>
+  <rect x="390" y="284" width="738" height="70" rx="10" fill="#080b11" stroke="#ff1838" stroke-opacity=".34"/>
+  <text x="412" y="311" fill="#ff6f80" font-family="monospace" font-size="12">CURRENT LOOP</text>
+  <text x="412" y="336" fill="#ffffff" font-family="monospace" font-size="16">READ THE SYSTEM  →  SHIP THE FIX  →  LEARN THE NEXT LAYER</text>
+  <text x="390" y="395" fill="#ff5268" font-family="monospace" font-size="13" letter-spacing="3">02 / SELECTED WORK</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="390" y="420" width="352" height="92" rx="10" fill="#17101a" stroke="#ff1838" stroke-opacity=".38"/><text x="412" y="453" fill="#ffffff" font-size="18" font-weight="700">SevinGuardian</text><text x="412" y="480" fill="#94a3b8" font-size="13">Server-side engineering workspace</text>
+    <rect x="776" y="420" width="352" height="92" rx="10" fill="#17101a" stroke="#ff1838" stroke-opacity=".38"/><text x="798" y="453" fill="#ffffff" font-size="18" font-weight="700">GlazeCore</text><text x="798" y="480" fill="#94a3b8" font-size="13">Reusable server-side foundations</text>
+    <rect x="390" y="530" width="352" height="92" rx="10" fill="#17101a" stroke="#ff1838" stroke-opacity=".38"/><text x="412" y="563" fill="#ffffff" font-size="18" font-weight="700">SevinFrostbite</text><text x="412" y="590" fill="#94a3b8" font-size="13">Paper plugin engineering</text>
+    <rect x="776" y="530" width="352" height="92" rx="10" fill="#17101a" stroke="#ff1838" stroke-opacity=".38"/><text x="798" y="563" fill="#ffffff" font-size="18" font-weight="700">SevinStations</text><text x="798" y="590" fill="#94a3b8" font-size="13">Reusable systems and services</text>
+  </g>
+  <text x="390" y="665" fill="#ff5268" font-family="monospace" font-size="13" letter-spacing="3">03 / SIGNAL</text>
+  <path d="M512 679L590 668 668 674 746 649 824 660 902 632 980 648 1058 615" fill="none" stroke="#ff1838" stroke-width="3" filter="url(#glow)"/>
+  <g fill="#ffffff"><circle cx="512" cy="679" r="4"/><circle cx="590" cy="668" r="4"/><circle cx="668" cy="674" r="4"/><circle cx="746" cy="649" r="4"/><circle cx="824" cy="660" r="4"/><circle cx="902" cy="632" r="4"/><circle cx="980" cy="648" r="4"/><circle cx="1058" cy="615" r="4"/></g>
+  <rect x="1" y="1" width="1198" height="758" rx="21" fill="none" stroke="#ff1838" stroke-opacity=".3"/>
+</svg>
