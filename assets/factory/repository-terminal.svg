@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="112" viewBox="0 0 480 112" role="img" aria-label="KYZ3N public profile repository"><title>Open KYZ3N public repository</title>
+<rect width="480" height="112" rx="3" fill="#15151b" stroke="#716057" stroke-width="2"/>
+<path d="M8 8H472v3H8Z" fill="#c54546"/><rect x="14" y="19" width="452" height="79" fill="#111116" stroke="#59434a"/>
+<path d="M25 29 35 36 25 43v-3l6-4-6-4z" fill="#edb574"/><text x="45" y="43" font-size="18" font-family="ui-monospace,monospace" font-weight="bold" fill="#ffe7c9">ItsKyz3n / ItsKyz3n</text>
+<text x="25" y="63" fill="#76d7c7" font-family="ui-monospace,monospace" font-size="12">OPEN PUBLIC PROFILE REPOSITORY</text>
+<rect x="268" y="54" width="7" height="11" fill="#76d7c7"><animate attributeName="opacity" values="1;1;0;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<path d="M25 80h427" stroke="#5b3941" stroke-width="2" stroke-dasharray="13 6"/>
+<g transform="translate(390 27)"><path d="M0 14 24 0 48 14 24 28Z" fill="#d8b294"/><path d="M0 14 24 28v27L0 41Z" fill="#78333b"/><path d="M24 28 48 14v27L24 55Z" fill="#af4c43"/><path d="M29 32 43 24v7l-14 8Z" fill="#ffc078"/></g></svg>

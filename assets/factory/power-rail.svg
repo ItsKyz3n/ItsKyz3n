@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="27" viewBox="0 0 920 27" role="img" aria-label="Animated factory power rail"><title>Factory power rail</title>
+<path d="M8 13h154l9-7h191l9 7h180l9 7h191l9-7h152" stroke="#462932" stroke-width="5" fill="none"/>
+<path d="M8 13h154l9-7h191l9 7h180l9 7h191l9-7h152" stroke="#ec4d4d" stroke-width="3" stroke-dasharray="18 145" fill="none"><animate attributeName="stroke-dashoffset" values="0;-815" dur="4.7s" repeatCount="indefinite"/></path>
+<path d="M8 18h154l9-7h191l9 7h180l9 7h191l9-7h152" stroke="#61605e" stroke-width="1" fill="none"/>
+<rect x="4" y="9" width="8" height="8" fill="#d68a51"/><rect x="908" y="9" width="8" height="8" fill="#7cddce"/>
+</svg>
