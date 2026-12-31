@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title desc">
+  <title id="title">KYZ3N systems core</title>
+  <desc id="desc">An animated red systems core with a stylized K mark.</desc>
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#35101a"/><stop offset="1" stop-color="#070a0f"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="420" height="300" rx="18" fill="url(#bg)" stroke="#ff1838" stroke-opacity=".55"/>
+  <g transform="translate(210 150)" fill="none" stroke="#ff1838" stroke-width="2">
+    <circle r="102" stroke-opacity=".3"><animate attributeName="r" values="82;112;82" dur="4s" repeatCount="indefinite"/></circle>
+    <circle r="76" stroke-opacity=".6" stroke-dasharray="3 12"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/></circle>
+    <circle r="49" stroke="#fff" stroke-opacity=".7"/>
+    <path d="M-19-44v88M-19-2l46-42M-19-2l49 46" stroke="#fff" stroke-width="10" stroke-linecap="round" filter="url(#glow)"/>
+    <path d="M-130 0h24M106 0h24M0-130v24M0 106v24"/>
+  </g>
+  <text x="210" y="278" text-anchor="middle" fill="#fda4af" font-family="monospace" font-size="13" letter-spacing="4">SYSTEMS CORE / KYZ3N</text>
+</svg>
