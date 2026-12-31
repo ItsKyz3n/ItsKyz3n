@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="245" height="78" viewBox="0 0 245 78" role="img" aria-label="TOOLKIT">
+  <path d="M9 26 37 10 211 16 225 64 30 69Z" fill="#09090b" stroke="#eac9bd" stroke-width="2.4" stroke-linejoin="bevel"/>
+  <path d="M15 23 36 15 77 18 54 24 29 41Z" fill="#aa1937"/>
+  <path d="M182 50 237 38 220 60 244 61 203 72Z" fill="#eac9bd"/>
+  <path d="M21 61 44 66 113 64" fill="none" stroke="#bd203f" stroke-width="3" stroke-linecap="square"/>
+  <path d="M37 11 71 10 67 16 34 18Z" fill="#f2e2db">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <text x="118.5" y="46" fill="#f4e3d9" text-anchor="middle" font-size="28" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-style="italic" letter-spacing="1.2">TOOLKIT</text>
+</svg>

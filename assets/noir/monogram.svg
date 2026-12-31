@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="100" viewBox="0 0 128 100" role="img" aria-label="KYZ3N monogram">
+<path fill="#b11b3c" d="M13 13 47 4 62 19 103 7 116 36 97 83 72 96 35 75 10 83Z"/>
+<path fill="#141116" stroke="#f6e4db" stroke-width="2.3" d="M22 28 105 13 100 77 35 87Z"/>
+<path fill="#f4e2d7" d="M38 29 54 26 49 45 74 20 93 18 66 48 91 69 68 75 48 57 42 79 25 81Z"/>
+<path stroke="#c92c4b" stroke-width="3" d="m26 91 76-16" stroke-linecap="round"><animate attributeName="opacity" dur="3.6s" values=".4;1;.4" repeatCount="indefinite"/></path>
+</svg>
