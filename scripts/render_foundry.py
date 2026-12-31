@@ -185,6 +185,54 @@ text {{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}}
 </svg>'''
 
 
+def streaks(days: list[Day]) -> tuple[int, int]:
+    best = run = 0
+    prev = None
+    for d in days:
+        if d.count:
+            run = run + 1 if prev == d.day - timedelta(days=1) else 1
+            best = max(best, run)
+            prev = d.day
+        else:
+            run = 0
+            prev = None
+    # A streak is still current if its latest active day was yesterday.
+    recent = days[-1].day
+    positive = {d.day for d in days if d.count}
+    end = recent if recent in positive else recent - timedelta(days=1)
+    current = 0
+    while end in positive:
+        current += 1
+        end -= timedelta(days=1)
+    return current, best
+
+
+def render_metrics(days: list[Day]) -> str:
+    current, best = streaks(days)
+    active = sum(d.count > 0 for d in days)
+    groups = []
+    for i, (value, label, accent) in enumerate([
+        (current, "CURRENT STREAK", "#e65c53"),
+        (best, "LONGEST STREAK", "#ffc47b"),
+        (active, "ACTIVE DAYS", "#79d9ca"),
+    ]):
+        x = 12 + i * 154
+        groups.append(f'<g><rect x="{x}" y="38" width="148" height="83" rx="2" fill="#1b1a20" stroke="#57484c"/>'
+                      f'<path d="M{x+8} 46h132v3H{x+8}Z" fill="{accent}"/>'
+                      f'<text x="{x+74}" y="79" fill="#fff0db" text-anchor="middle" font-size="30" font-weight="700">{value}</text>'
+                      f'<text x="{x+74}" y="102" text-anchor="middle" fill="#e4cabb" font-size="10">{label}</text></g>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="480" height="147" viewBox="0 0 480 147" role="img" aria-label="Current streak {current} days, longest streak {best} days, {active} active days in the publicly visible calendar">
+<title>Public contribution streak metrics</title>
+<rect width="480" height="147" rx="3" fill="#101013" stroke="#68534f" stroke-width="2"/>
+<path d="M8 8H472v3H8Z" fill="#af3b43"/>
+<g font-family="ui-monospace,Consolas,monospace">
+<text x="14" y="27" font-size="15" font-weight="bold" fill="#fff0db">FOUNDRY OUTPUT</text>
+<rect x="451" y="20" width="7" height="7" fill="#79d9ca"/>
+{''.join(groups)}
+<text x="14" y="137" font-size="10" fill="#b5a599">PUBLIC CALENDAR • THROUGH {days[-1].day.isoformat()}</text></g>
+</svg>'''
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--username", default="ItsKyz3n")
@@ -196,6 +244,7 @@ def main():
     result = render(days, args.username)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(result, encoding="utf-8")
+    args.output.with_name("foundry-metrics.svg").write_text(render_metrics(days), encoding="utf-8")
     print(f"Rendered {len(days)} days, {sum(d.count for d in days)} public contributions, {sum(d.count>0 for d in days)} active days.")
 
 

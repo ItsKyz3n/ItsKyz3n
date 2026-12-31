@@ -2,7 +2,7 @@
 import datetime as dt
 import unittest
 import xml.etree.ElementTree as ET
-from render_foundry import parse_calendar, render
+from render_foundry import parse_calendar, render, render_metrics, streaks
 
 def fixture(missing=None):
     start = dt.date(2026, 1, 1)
@@ -28,6 +28,9 @@ class FoundryTest(unittest.TestCase):
         self.assertIn("8 contributions, 2 active days, busiest day 7", ET.tostring(root, encoding="unicode"))
         self.assertIn("prefers-reduced-motion:reduce", svg)
         self.assertIn("2026-01-13: 7 public contributions", svg)
+        self.assertEqual(streaks(days), (0, 1))
+        self.assertIn("longest streak 1 days", render_metrics(days))
+        ET.fromstring(render_metrics(days))
 
     def test_refuse_missing_exact_counts(self):
         with self.assertRaisesRegex(ValueError, "Exact contribution count missing"):

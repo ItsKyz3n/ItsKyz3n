@@ -68,7 +68,7 @@ My goal is to create systems that remain understandable, efficient and dependabl
   <a href="https://github.com/ItsKyz3n/ItsKyz3n/blob/main/scripts/render_foundry.py"><img src="./assets/factory/contribution-foundry.svg" width="100%" alt="KYZ3N Contribution Foundry: a custom animated three-dimensional calendar built from publicly visible GitHub contributions"/></a>
 </div>
 
-<sub>Every block represents a real calendar day. Height reflects relative public contribution volume; the moving conveyor and scanner illustrate the industrial theme.</sub>
+<sub>Every block represents a real calendar day. Heights reflect relative contribution volume; the conveyor and scanner illustrate the industrial theme. The foundry refreshes automatically via GitHub Actions.</sub>
 
 <div align="center">
   <a href="https://github.com/ItsKyz3n"><img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsKyz3n&amp;bg_color=101013&amp;color=e9cdb6&amp;line=e65c53&amp;point=79d9ca&amp;area=true&amp;area_color=91333f&amp;hide_border=true&amp;hide_title=true" width="100%" alt="Live recent GitHub contribution activity"/></a>
@@ -77,7 +77,7 @@ My goal is to create systems that remain understandable, efficient and dependabl
 <table width="100%">
 <tr>
 <td width="49%" align="center" valign="middle">
-  <img src="./assets/factory/toolkit-title.svg" width="275" alt="Toolkit and lab"/>
+  <img src="./assets/factory/toolkit-title.svg" width="330" alt="Toolkit and lab"/>
   <br/>
   <b>Core development tools</b>
   <br/>
@@ -92,7 +92,7 @@ My goal is to create systems that remain understandable, efficient and dependabl
 <td width="51%" valign="middle" align="center">
   <a href="https://github.com/ItsKyz3n/ItsKyz3n"><img src="./assets/factory/repository-terminal.svg" width="100%" alt="Open KYZ3N public profile repository"/></a>
   <br/>
-  <a href="https://github.com/ItsKyz3n"><img src="https://streak-stats.demolab.com?user=ItsKyz3n&amp;background=101013&amp;hide_border=true&amp;ring=E65C53&amp;fire=FFC47B&amp;currStreakLabel=79D9CA&amp;sideLabels=E9CDB6&amp;currStreakNum=FFF0DB&amp;sideNums=FFF0DB&amp;dates=AA9B91&amp;stroke=544549" width="100%" alt="GitHub contribution streak statistics"/></a>
+  <a href="https://github.com/ItsKyz3n/ItsKyz3n/blob/main/scripts/render_foundry.py"><img src="./assets/factory/foundry-metrics.svg" width="100%" alt="Real public contribution streak and active-day metrics"/></a>
 </td>
 </tr>
 </table>
