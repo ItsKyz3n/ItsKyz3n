@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="50" viewBox="0 0 330 50" role="img" aria-label="TOOLKIT &amp; LAB"><title>TOOLKIT &amp; LAB</title>
+<path d="M13 3H317V9h9v32h-9v6H13v-6H4V9h9Z" fill="#15151a" stroke="#766158" stroke-width="1.5"/>
+<path d="M14 8H316v3H14Z" fill="#b3313e"/><path d="M13 39h304v3H13Z" fill="#54313b"/>
+<path d="M15 13h12v5H15Z M15 20h12v5H15Z M15 27h12v5H15Z" fill="#e17c45"/>
+<path d="M303 13h12v5h-12Z M303 20h12v5h-12Z" fill="#74d4c8"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></path>
+<text x="165" y="31.5" font-family="ui-monospace, Consolas, monospace" font-weight="700" font-size="20" letter-spacing="1.8" fill="#fff0db" text-anchor="middle">TOOLKIT &amp; LAB</text>
+</svg>

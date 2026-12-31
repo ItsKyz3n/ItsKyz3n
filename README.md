@@ -77,7 +77,7 @@ My goal is to create systems that remain understandable, efficient and dependabl
 <table width="100%">
 <tr>
 <td width="49%" align="center" valign="middle">
-  <img src="./assets/factory/toolkit-title.svg" width="330" alt="Toolkit and lab"/>
+  <img src="./assets/factory/toolkit-title-v2.svg" width="330" alt="Toolkit and lab"/>
   <br/>
   <b>Core development tools</b>
   <br/>
