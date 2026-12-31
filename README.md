@@ -34,8 +34,8 @@ My interests include plugin architecture, optimization, anti-cheat mechanisms an
 
 <img align="right" src="./assets/noir/monogram.svg" width="102" alt="KYZ3N signature mark"/>
 
-> [!IMPORTANT]
-> **Build for the server you actually run.**
+> [!CAUTION]
+> **Test under real server load.**
 >
 > Performance, integrity and maintainability are part of the design.
 
