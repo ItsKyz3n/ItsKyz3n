@@ -82,6 +82,9 @@ Areas I'm actively exploring and building toward:
 
 These are working modules in my public profile project. The [public repository catalog](https://github.com/ItsKyz3n?tab=repositories) is the place to explore other available work.
 <!-- PUBLIC-PROJECTS:START -->
+**More public projects**
+
+- [-IR-Tunnel.v2](https://github.com/ItsKyz3n/-IR-Tunnel.v2) · 0 stars
 <!-- PUBLIC-PROJECTS:END -->
 
 ## Factory control room
